@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#00675e"><title>数学二 · 线性代数</title></head><body>
+<script>
+let id=location.hash.slice(1)
+try{if(!id)id=JSON.parse(localStorage.getItem('math2la-v1')||'{}').last}catch{}
+let m=/^c([1-6])t([1-9]\d*)$/.exec(id)
+location.replace('chapter'+(m?m[1]:1)+'.html'+(m?'#'+id:''))
+</script><a href="chapter1.html">打开第一章</a></body></html>
